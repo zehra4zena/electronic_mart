@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ElectroMart — Devices & Tools</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">ElectroMart</div>
+      <nav class="nav">
+        <button id="view-products" class="btn btn-pink">Products</button>
+        <button id="view-cart" class="btn btn-pink">Cart (<span id="cart-count">0</span>)</button>
+      </nav>
+    </header>
+
+    <main id="main" class="container">
+  <section id="products" class="grid"></section>
+      <section id="cart" class="hidden"></section>
+    </main>
+
+    <!-- Chat button -->
+    <div id="chat-widget" class="chat-widget">
+      <button id="open-chat" class="chat-btn">Chat</button>
+      <div id="chat-modal" class="chat-modal hidden">
+        <div class="chat-header">
+          <span>Support</span>
+          <button id="close-chat" class="btn btn-white small">X</button>
+        </div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-name" placeholder="Your name" required />
+          <textarea id="chat-text" placeholder="Type your message..." required></textarea>
+          <button class="btn btn-pink" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
